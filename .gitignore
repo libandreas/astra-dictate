@@ -33,7 +33,7 @@
 
 !/www/
 /www/*
-!/www/index-8.html
+!/www/index.html
 !/www/channel-player-8.js
 !/www/goatcounter.js
 !/www/load-8.js

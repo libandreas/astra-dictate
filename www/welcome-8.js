@@ -916,7 +916,7 @@ function acceptPhone(connection, outgoing = false) {
 
 async function joinInvitation(url) {
 	const id = url.searchParams.get('pd');
-	if (desktopPage || url.protocol !== 'https:' || !url.pathname.endsWith('/index-8.html') ||
+	if (desktopPage || url.protocol !== 'https:' || !url.pathname.endsWith('/www/index.html') ||
 		!/^[-a-zA-Z0-9_]+$/.test(id || '') || id === computerPeer?.id) {
 		throw new Error('Invalid Dictate invitation.');
 	}
